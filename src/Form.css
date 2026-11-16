@@ -1,0 +1,40 @@
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 350px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.formulario h2 {
+  text-align: center;
+}
+
+.formulario label {
+  font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.formulario button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2874a6;
+  color: white;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background-color: #1f618d;
+}
