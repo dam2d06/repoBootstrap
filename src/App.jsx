@@ -2,6 +2,9 @@
 import { useState } from "react";
 import MiLista from "./MiLista";
 import Form from "./Formulario";
+import Header from "./Header";
+import Footer from "./Footer";
+import imagenFondo from "./img/imagenFondo.png"
 
 function App() {
   const [reservas, setReservas] = useState([
@@ -367,15 +370,19 @@ function App() {
   };
 
   return (
-    <div>
-      <MiLista reserva={reservas} />
+    <div className = "container-fluid mt-4" style={{backgroundImage:`url(${imagenFondo})`, backgroundSize : "cover", backgroundRepeat:"no-repeat"}}>
+      <div className = "row">
+        <Header></Header>
+        <MiLista reserva={reservas} />
 
-      <Form
-        usuarios={usuarios}
-        listaSalas={listaSalas}
-        listaHorarios={listaHorarios}
-        agregarReserva={agregarReserva}
-      />
+        <Form
+          usuarios={usuarios}
+          listaSalas={listaSalas}
+          listaHorarios={listaHorarios}
+          agregarReserva={agregarReserva}
+        />
+        <Footer></Footer>
+      </div>
     </div>
   );
 }

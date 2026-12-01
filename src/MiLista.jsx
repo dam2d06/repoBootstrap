@@ -3,9 +3,10 @@ import "./MiLista.css";
 
 export default function MiLista({ reserva }) {
     return (
-        <div className="tabla-contenedor">
-            <table className="tabla-reservas">
-                <thead>
+        <div className="w-50 table-responsive">
+            <table className="table table-bordered table-sm">
+                <caption>Lista de reservas</caption>
+                <thead className="table-dark">
                     <tr>
                         <th>ID Reserva</th>
                         <th>Usuario</th>
@@ -18,7 +19,7 @@ export default function MiLista({ reserva }) {
                     </tr>
                 </thead>
 
-                <tbody>
+                <tbody className="table-light">
                     {reserva.map((r) => (
                         <tr key={r.id}>
                             <td>{r.id}</td>

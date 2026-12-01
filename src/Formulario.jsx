@@ -19,11 +19,12 @@ function Form({ usuarios, listaSalas, listaHorarios, agregarReserva }) {
   };
 
   return (
-    <form className="formulario" onSubmit={handleSubmit}>
+    <div className = "col-12 col-md-6">
+    <form onSubmit={handleSubmit}>
       <h2>Nueva reserva</h2>
 
-      <label htmlFor="usuario">Usuario</label>
-      <select id="usuario" name="usuario" required>
+      <label className="mb-3 form-label">Usuario</label>
+      <select className="mb-3 form-control" id="usuario" name="usuario" required>
         <option value="">Selecciona un usuario</option>
         {usuarios.map((usuario) => (
           <option key={usuario.idUser} value={usuario.idUser}>
@@ -32,8 +33,8 @@ function Form({ usuarios, listaSalas, listaHorarios, agregarReserva }) {
         ))}
       </select>
 
-      <label htmlFor="sala">Sala</label>
-      <select id="sala" name="sala" required>
+      <label className="mb-3 form-label" htmlFor="sala">Sala</label>
+      <select className="mb-3 form-control" id="sala" name="sala" required>
         <option value="">Selecciona una sala</option>
         {listaSalas.map((sala) => (
           <option key={sala.idSala} value={sala.idSala}>
@@ -42,8 +43,8 @@ function Form({ usuarios, listaSalas, listaHorarios, agregarReserva }) {
         ))}
       </select>
 
-      <label htmlFor="horario">Horario</label>
-      <select id="horario" name="horario" required>
+      <label className="mb-3 form-label" htmlFor="horario">Horario</label>
+      <select className="mb-3 form-control" id="horario" name="horario" required>
         <option value="">Selecciona un horario</option>
         {listaHorarios.map((horario) => (
           <option key={horario.id} value={horario.id}>
@@ -52,24 +53,26 @@ function Form({ usuarios, listaSalas, listaHorarios, agregarReserva }) {
         ))}
       </select>
 
-      <label htmlFor="motivo">Motivo</label>
-      <input
+      <label className="mb-3 form-label" htmlFor="motivo">Motivo</label>
+      <input className="mb-3 form-control"
         type="text"
         id="motivo"
         name="motivo"
         required
       />
 
-      <label htmlFor="fechaReserva">Fecha de reserva</label>
+      <label className="mb-3 form-label" htmlFor="fechaReserva">Fecha de reserva</label>
       <input
+        className="mb-3 form-control"
         type="date"
         id="fechaReserva"
         name="fechaReserva"
         required
       />
 
-      <button type="submit">Crear reserva</button>
+      <button style={{backgroundColor:"#88E788"}} className="btn btn-verde mx-auto d-grid" type="submit">Crear reserva</button>
     </form>
+    </div>
   );
 }
 
